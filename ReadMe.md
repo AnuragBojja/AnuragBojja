@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:0d1117&height=160&section=header&text=Anurag%20Bojja&fontSize=50&fontColor=58a6ff&fontAlignY=40" />
 
-<p align="center"><strong>Cloud DevOps Engineer | AWS &amp; GCP | Terraform | Kubernetes | CI/CD</strong></p>
+<p align="center"><strong>Cloud DevOps Engineer | AWS, Azure &amp; GCP | Terraform | Kubernetes | CI/CD</strong></p>
 
 <p>
-  <a href="mailto:anuragbojja329@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anuragbojja329%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22" />
+  <a href="mailto:anuragbojja07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-anuragbojja07%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22" />
   </a>
   <a href="https://www.linkedin.com/in/anurag-bojja-81a405192/">
     <img src="https://img.shields.io/badge/LinkedIn-Anurag%20Bojja-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161b22" />
@@ -30,14 +30,14 @@
 name       : Anurag Bojja
 title      : Cloud DevOps Engineer
 location   : Los Angeles, CA  |  Open to Relocation & Remote
-experience : 3 years
+experience : 3+ years
 education  : M.S. Computer Science — University of Wisconsin–Milwaukee
-focus      : AWS & GCP · Infrastructure as Code · CI/CD · Kubernetes · Cloud Operations
+focus      : AWS, Azure & GCP · Infrastructure as Code · CI/CD · Kubernetes · Cloud Operations
 research   : Springer ICDSAI 2023 — NLP Sentiment Analysis
 goal       : Cloud Engineering · DevOps Engineering · Secure, Reliable Cloud Operations
 ```
 
-Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP infrastructure**, CI/CD automation, and containerized applications across financial services, SaaS, and e-commerce environments. Hands-on with **Terraform, Docker, Kubernetes, Jenkins, GitHub Actions, Helm, and Argo CD** for infrastructure provisioning and application delivery. Skilled in **Python, Bash, Linux, cloud monitoring, and deployment troubleshooting**, with an emphasis on reliable production operations, repeatable configurations, and least-privilege security practices.
+Cloud DevOps Engineer with **3+ years of experience** provisioning, automating, and operating cloud infrastructure across **AWS, Azure, and GCP**. Skilled in **Terraform, Ansible, Docker, Kubernetes (EKS, AKS, GKE), Helm, CI/CD, and GitOps** using Jenkins, GitHub Actions, and Argo CD. Experienced in Kubernetes autoscaling, persistent storage management, production troubleshooting, DevSecOps, and observability using **Datadog, Prometheus, and Grafana**. Proficient in infrastructure automation using **Python, Boto3, Bash, and AWS CLI**, with a **20%** reduction in manual infrastructure verification effort.
 
 ---
 
@@ -45,7 +45,7 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 
 ### ☁️ Cloud Platforms & Infrastructure
 
-**AWS** — EC2, S3, VPC, IAM, EKS, RDS, ELB/ALB, Route 53, CloudWatch, ECR, ACM, Systems Manager (SSM).
+**AWS** — EC2, S3, VPC, IAM, EKS, RDS, ELB/ALB, Route 53, CloudWatch, ECR, ACM, Systems Manager (SSM), ECS, Lambda, API Gateway, SQS, EBS, EFS, CloudFront.
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
@@ -59,8 +59,24 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![ECR](https://img.shields.io/badge/ECR-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![ACM](https://img.shields.io/badge/ACM-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![SSM](https://img.shields.io/badge/SSM-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![ECS](https://img.shields.io/badge/ECS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![API Gateway](https://img.shields.io/badge/API%20Gateway-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![SQS](https://img.shields.io/badge/SQS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![EBS](https://img.shields.io/badge/EBS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![EFS](https://img.shields.io/badge/EFS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![CloudFront](https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
-**GCP** — Compute Engine, Cloud Storage, VPC, Cloud IAM, Cloud Run, Cloud Monitoring.
+**Azure** — Virtual Machines, VNet, AKS, ACR, Azure RBAC.
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure VMs](https://img.shields.io/badge/Azure%20VMs-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![VNet](https://img.shields.io/badge/VNet-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![ACR](https://img.shields.io/badge/ACR-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure RBAC](https://img.shields.io/badge/Azure%20RBAC-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**GCP** — Compute Engine, Cloud Storage, VPC, Cloud IAM, Cloud Run, Cloud Monitoring, Cloud SQL, GKE.
 
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Compute Engine](https://img.shields.io/badge/Compute%20Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
@@ -69,6 +85,8 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![Cloud IAM](https://img.shields.io/badge/Cloud%20IAM-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Cloud Monitoring](https://img.shields.io/badge/Cloud%20Monitoring-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Cloud SQL](https://img.shields.io/badge/Cloud%20SQL-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![GKE](https://img.shields.io/badge/GKE-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 ### 🧱 Infrastructure as Code & Configuration Management
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
@@ -76,6 +94,7 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![CloudFormation](https://img.shields.io/badge/CloudFormation-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Remote State Management](https://img.shields.io/badge/Remote%20State%20Management-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![HCL](https://img.shields.io/badge/HCL-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
 ### 🐳 Containers & Orchestration
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -85,6 +104,13 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![GitOps](https://img.shields.io/badge/GitOps-F05032?style=flat-square&logo=git&logoColor=white)
 ![StatefulSets](https://img.shields.io/badge/StatefulSets-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![HPA](https://img.shields.io/badge/HPA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kustomize](https://img.shields.io/badge/Kustomize-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Cluster Autoscaler](https://img.shields.io/badge/Cluster%20Autoscaler-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![PV/PVC](https://img.shields.io/badge/PV%2FPVC-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![CSI Drivers](https://img.shields.io/badge/CSI%20Drivers-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Ingress](https://img.shields.io/badge/Ingress-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Health Probes](https://img.shields.io/badge/Health%20Probes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 ### ⚙️ CI/CD & Version Control
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
@@ -93,6 +119,9 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=flat-square&logo=apachegroovy&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Jenkins Shared Libraries](https://img.shields.io/badge/Jenkins%20Shared%20Libraries-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Nexus Repository](https://img.shields.io/badge/Nexus%20Repository-1B1C30?style=flat-square&logo=sonatype&logoColor=white)
+![Quality Gates](https://img.shields.io/badge/Quality%20Gates-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 
 ### 🔒 Security & DevSecOps
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
@@ -102,12 +131,18 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![Secrets Management](https://img.shields.io/badge/Secrets%20Management-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Kubernetes RBAC](https://img.shields.io/badge/Kubernetes%20RBAC-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Least-Privilege IAM](https://img.shields.io/badge/Least--Privilege%20IAM-232F3E?style=flat-square&logo=amazoniam&logoColor=FF9900)
+![Checkov](https://img.shields.io/badge/Checkov-4B3FA7?style=flat-square&logo=paloaltonetworks&logoColor=white)
+![AWS Secrets Manager](https://img.shields.io/badge/AWS%20Secrets%20Manager-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure Key Vault](https://img.shields.io/badge/Azure%20Key%20Vault-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![IRSA](https://img.shields.io/badge/IRSA-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 ### 📈 Monitoring, Logging & Operations
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=flat-square&logo=amazoncloudwatch&logoColor=white)
 ![Cloud Monitoring](https://img.shields.io/badge/Cloud%20Monitoring-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Incident Management](https://img.shields.io/badge/Incident%20Management-44546A?style=flat-square&logo=jira&logoColor=white)
 ![Root Cause Analysis](https://img.shields.io/badge/Root%20Cause%20Analysis-44546A?style=flat-square&logo=jira&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
@@ -125,8 +160,10 @@ Cloud DevOps Engineer with **3 years of experience** supporting **AWS and GCP in
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
 ![AWS CLI](https://img.shields.io/badge/AWS%20CLI-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
 ![Google Cloud CLI](https://img.shields.io/badge/Google%20Cloud%20CLI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Boto3](https://img.shields.io/badge/Boto3-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Networking fundamentals:** TCP/IP, DNS, HTTP/HTTPS, subnetting, routing, and cloud network security.
+**Networking fundamentals:** TCP/IP, DNS, HTTP/HTTPS, SSL/TLS, subnetting, routing, NAT gateways, load balancing, VPC peering, multi-AZ architecture, and cloud network security.
 
 ---
 
@@ -230,37 +267,34 @@ Deployed the application across AWS (IaaS) and Azure (PaaS) in a multi-cloud arc
 ### Cloud DevOps Engineer | Saigon Technology
 *August 2026 – Present*
 
-- Maintain **Terraform configurations for AWS infrastructure**, validating plan outputs and reviewing proposed changes before deployment.
-- Update **GitHub Actions workflows for 4 application services**, automating Docker image builds, validation checks, and staging deployments.
-- Troubleshoot **Amazon EKS deployments** using pod events, container logs, and readiness probe results.
-- Configure **Helm values and Argo CD application settings** to keep deployment configurations consistent across environments.
-- Review **Amazon CloudWatch alerts and application logs** to investigate deployment issues and document escalation details.
-- Assist with **GCP Cloud Run releases**, verifying service configurations and checking Cloud Monitoring results.
-- Develop **Python and Bash scripts** for deployment validation, cloud resource checks, and routine operational tasks.
+- Provision and maintain AWS and Azure infrastructure using **reusable Terraform modules**, standardizing EC2, VPC, Azure VMs, and VNet configurations through version-controlled deployments.
+- Manage and enhance **GitHub Actions CI/CD workflows** for four internal application services, integrating automated builds, Trivy vulnerability scanning, validation checks, and environment-specific deployments.
+- Operate and troubleshoot Kubernetes workloads across **Amazon EKS and Azure AKS** for 10+ services, managing HPA and Cluster Autoscaler configurations and resolving resource constraints, ingress, health probe failures, and scheduling issues.
+- Implement GitOps deployments for a backend application on Kubernetes using **Argo CD, Helm, and Kustomize**; maintain declarative configurations and application synchronization, manage versioned images in ECR and ACR, and preserve rollback readiness.
+- Configure **Datadog, Prometheus, Grafana, CloudWatch, and Azure Monitor** to track Kubernetes workload health and infrastructure performance, including backend workloads monitored with Datadog and Prometheus, supporting proactive alerting, production troubleshooting, and root cause analysis.
+- Harden AWS and Azure infrastructure using IAM and Azure RBAC, manage secrets through **Azure Key Vault**, enforce least-privilege access, and validate infrastructure code with Checkov before deployment.
+- Automate infrastructure validation, deployment verification, and recurring resource health checks using **Python, Boto3, Bash, PowerShell, and AWS CLI** to reduce manual operational effort.
 
 ### DevOps Engineer | Synchrony Financials
 *January 2025 – July 2026*
 
-- Developed **Jenkins CI/CD pipelines for 6 applications**, integrating build validation, automated testing, and deployment stages for controlled releases.
-- Maintained reusable **Terraform modules across 3 AWS environments**, standardizing VPC, EC2, and security group configurations.
-- Supported production **Amazon EKS workloads**, troubleshooting failed rollouts, resource constraints, and readiness probe failures.
-- Automated routine Linux administration using **Python and Bash**, reducing manual maintenance verification time by **20%**.
-- Reviewed **AWS IAM permissions and Secrets Manager configurations** with security teams during deployment preparation.
-- Configured **CloudWatch dashboards and alerts** to improve application infrastructure visibility and incident investigation.
-- Assisted with **GCP Compute Engine and Cloud Storage provisioning**, including documentation of networking and access requirements.
-- Coordinated financial application releases, tracking approvals, deployment results, rollback readiness, and support handoffs.
+- Engineered **Jenkins CI/CD pipelines for six applications**, integrating automated testing, SonarQube quality gates, Nexus artifact management, deployment approvals, and rollback procedures for controlled releases.
+- Developed **reusable Terraform modules across three AWS environments**, standardizing EC2, VPCs, RDS, EBS, EFS, subnets, NAT gateways, security groups, and load balancers through version-controlled provisioning.
+- Provisioned and maintained **GCP application environments** using Compute Engine, Cloud Storage, Cloud SQL, and VPC networks, supporting infrastructure availability and application deployments.
+- Deployed and maintained Kubernetes workloads for 5+ backend services across **EKS and GKE** using Docker and Helm, configuring resource allocation, HPA, PVCs, StorageClasses, and CSI drivers to support deployment stability.
+- Automated Linux administration, configuration management, and infrastructure health checks using **Ansible, Python, and Bash**, reducing manual verification effort by **20%**.
+- Secured AWS and GCP resources through IAM-based access controls and encryption, using **AWS Secrets Manager** for secrets management in alignment with financial industry security requirements.
+- Established centralized monitoring and alerting for backend applications using **CloudWatch, GCP Cloud Monitoring, Prometheus, and Grafana** to support production incident investigation and resource utilization analysis.
 
 ### Associate DevOps Engineer | Webkul Software
 *March 2022 – July 2023*
 
-- Assisted with **AWS EC2 provisioning and Linux configuration** for e-commerce applications under senior engineer supervision.
-- Monitored application and infrastructure health through **CloudWatch and Linux logs**, escalating utilization and availability issues.
-- Updated **Jenkins build jobs** and investigated pipeline failures related to dependencies, scripts, and configuration.
-- Built and validated **Docker images** for development workloads, reporting container startup issues to developers.
-- Maintained **Git branches and deployment documentation** supporting code reviews and scheduled storefront releases.
-- Automated Linux log collection and disk-usage checks with **Bash**, saving approximately **2 hours per week**.
-- Assisted with **Terraform changes to AWS networking resources**, validating plans before approved test-environment updates.
-- Supported a **GCP Compute Engine test environment** through health checks, access verification, and deployment troubleshooting.
+- Supported **AWS infrastructure provisioning** using EC2, S3, ECS, CloudFront, VPCs, and security groups for e-commerce development environments and application deployments.
+- Maintained **Jenkins build jobs** and Git repositories, resolving dependency errors, build failures, and configuration issues to support developer release workflows.
+- Built **Docker images and Docker Compose configurations** to standardize runtime environments across development and testing workflows.
+- Supported **Terraform and AWS CloudFormation** provisioning, validating resource configurations and reviewing execution plans before approved infrastructure changes.
+- Developed **Bash scripts** to automate log collection, disk utilization checks, and routine Linux maintenance, saving approximately **2 hours per week**.
+- Monitored **CloudWatch metrics and Linux system logs** to identify resource utilization trends, infrastructure performance issues, and application availability concerns for escalation.
 
 ---
 
@@ -292,10 +326,10 @@ Developed a Python application using BeautifulSoup, Selenium, and NLP preprocess
 ## 💡 Currently Focused On
 
 ```text
-✦  AWS & GCP cloud infrastructure and deployment automation
+✦  AWS, Azure & GCP cloud infrastructure and deployment automation
 ✦  DevOps / Cloud Engineering roles focused on reliable operations
 ✦  Terraform modules, infrastructure reviews, and configuration consistency
-✦  Kubernetes / EKS troubleshooting, Helm, and Argo CD delivery
+✦  Kubernetes (EKS, AKS, GKE) troubleshooting, Helm, and Argo CD delivery
 ✦  CI/CD automation, cloud monitoring, incident response, and security checks
 ```
 
